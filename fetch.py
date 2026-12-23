@@ -10,7 +10,6 @@ CATS = {
  "indie": (20, "levelsio marckohlbrugge dannypostmaa tibo_maker coreyhaines mckaywrigley swyx simonw arvidkahl DagobertRenouf yongfook jonbuda michaelaubry dvassallo DanielPriestley AlexHormozi Codie_Sanchez gregisenberg SahilBloom JustinWelsh".split()),
  "deals": (15, "Wario64 Slickdeals CheapAssGamer dealnews BradDeals ThePointsGuy DoctorofCredit FrequentMiler OneMileataTime dansdeals bensbargains DealMoonOfficial couponfollow RetailMeNot KrazyCouponLady ClarkHoward".split()),
  }
-# fix tech list duplicates/typos: replace tail with known tech accounts
 CATS["tech"] = (25, "newsycombinator TechCrunch TheVerge WIRED arstechnica ProductHunt ycombinator a16z Sequoia benthompson MIT_CSAIL StanfordHAI paperswithcode TheRundownAI rowancheung lexfridman hubermanlab rasbt svpino BinduReddy dotey op7418 virattt ai_for_success TheAIEdge".split())
 
 UA={"User-Agent":"x-radar/1.0 (personal research)"}
