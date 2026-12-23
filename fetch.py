@@ -9,8 +9,7 @@ CATS = {
  "founder": (20, "sama karpathy ylecun AndrewYNg demishassabis elonmusk satyanadella sundarpichai BillGates naval paulg GarryTan AravSrinivas AmjadMasad GuillermoRauch dhh ClementDelangue miramurati gdb fchollet hardmaru drfeifei JeffDean IlyaSutskever".split()),
  "indie": (20, "levelsio marckohlbrugge dannypostmaa tibo_maker coreyhaines mckaywrigley swyx simonw arvidkahl DagobertRenouf yongfook jonbuda michaelaubry dvassallo DanielPriestley AlexHormozi Codie_Sanchez gregisenberg SahilBloom JustinWelsh".split()),
  "deals": (15, "Wario64 Slickdeals CheapAssGamer dealnews BradDeals ThePointsGuy DoctorofCredit FrequentMiler OneMileataTime dansdeals bensbargains DealMoonOfficial couponfollow RetailMeNot KrazyCouponLady ClarkHoward".split()),
- "tech": (25, "newsycombinator TechCrunch TheVerge WIRED arstechnica ProductHunt ycombinator a16z Sequoia benthompson MIT_CSAIL StanfordHAI paperswithcode TheRundownAI rowancheung lexfridman hubermanlab rasbt svpino BinduReddy BinduReddyAI bindureddy erolwinther bindureddy2bindu bindureddyAI".split()),
-}
+ }
 # fix tech list duplicates/typos: replace tail with known tech accounts
 CATS["tech"] = (25, "newsycombinator TechCrunch TheVerge WIRED arstechnica ProductHunt ycombinator a16z Sequoia benthompson MIT_CSAIL StanfordHAI paperswithcode TheRundownAI rowancheung lexfridman hubermanlab rasbt svpino BinduReddy dotey op7418 virattt ai_for_success TheAIEdge".split())
 
